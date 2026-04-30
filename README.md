@@ -18,5 +18,4 @@ Backend API for the Task Management System built with .NET.
 dotnet run
 
 ## API Endpoints
-- GET /api/tasks
-- POST /api/tasks
+-----
